@@ -1,7 +1,7 @@
 ---
 title: Efecto de variables macroeconómicas sobre la tasa de desempleo en Colombia
   (2007–2023)
-author: "Tu nombre y nombre compañero"
+Students: "Mateo Ruiz R & Juan D. Zambrano"
 date: "Mayo 2026"
 output:
   pdf_document: default
